@@ -6,6 +6,23 @@
 
 const CHANGELOG = [
   {
+    version: '1.3.4',
+    changes: [
+      {
+        title: 'A control panel made for tablets',
+        detail: 'The browser control panel has big camera buttons, numbered to match the Stream Deck and Companion URLs, and larger, easier-to-read text. Every button is now easy to hit with a finger.',
+      },
+      {
+        title: 'See which camera is on screen',
+        detail: 'The camera you picked turns white with a red "On screen" marker, so it stands out at a glance.',
+      },
+      {
+        title: 'A calmer look',
+        detail: 'The control panel now uses plain greys and white. Green and red only show whether a PC is connected or something went wrong.',
+      },
+    ],
+  },
+  {
     version: '1.3.3',
     changes: [
       {
